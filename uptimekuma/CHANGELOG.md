@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.31](https://github.com/bborchers/ha-addons-uptimekuma/compare/v0.5.30...v0.5.31) (2026-12-06)
+
+### Dependency Updates
+
+* **deps:** update dependency apprise to v2.4.0 ([#53](https://github.com/bborchers/ha-addons-uptimekuma/issues/53)) ([b9bbce9](https://github.com/bborchers/ha-addons-uptimekuma/commit/b9bbce998f39ea983be4f269e2afa71924acbd4c))
+
+
 ## [0.5.30](https://github.com/bborchers/ha-addons-uptimekuma/compare/v0.5.29...v0.5.30) (2026-12-06)
 
 ### Dependency Updates
