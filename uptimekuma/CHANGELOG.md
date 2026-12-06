@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.30](https://github.com/bborchers/ha-addons-uptimekuma/compare/v0.5.29...v0.5.30) (2026-12-06)
+
+### Dependency Updates
+
+* **deps:** update dependency louislam/uptime-kuma to v2.5.13 ([#52](https://github.com/bborchers/ha-addons-uptimekuma/issues/52)) ([ef74c7a](https://github.com/bborchers/ha-addons-uptimekuma/commit/ef74c7a6e4a12a846c89ac66daf3232d4faa96a4))
+
+
 ## [0.5.29](https://github.com/bborchers/ha-addons-uptimekuma/compare/v0.5.28...v0.5.29) (2026-11-21)
 
 ### Dependency Updates
