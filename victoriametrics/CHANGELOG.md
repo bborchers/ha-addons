@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.9](https://github.com/bborchers/ha-addons-victoriametrics/compare/v1.6.8...v1.6.9) (2026-12-26)
+
+### Bug Fixes
+
+* validate VictoriaMetrics images before release ([#31](https://github.com/bborchers/ha-addons-victoriametrics/issues/31)) ([25d2275](https://github.com/bborchers/ha-addons-victoriametrics/commit/25d2275c27d460d52bd12e8e5dfeb6e833cdf32a))
+
+
 ## [1.6.8](https://github.com/bborchers/ha-addons-victoriametrics/compare/v1.6.7...v1.6.8) (2026-12-26)
 
 ### Dependency Updates
