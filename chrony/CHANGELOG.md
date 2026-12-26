@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.7.12](https://github.com/bborchers/ha-addons-chrony/compare/v0.7.11...v0.7.12) (2026-12-26)
+
+### Dependency Updates
+
+* **deps:** update hassio-addons base image to v22 ([#36](https://github.com/bborchers/ha-addons-chrony/issues/36)) ([5a861ce](https://github.com/bborchers/ha-addons-chrony/commit/5a861ceb1b34fdf8bb8166d3cef46bf306712c9b))
+
+### CI Updates
+
+* **ci:** update dependency node to v26 ([#34](https://github.com/bborchers/ha-addons-chrony/issues/34)) ([540cf74](https://github.com/bborchers/ha-addons-chrony/commit/540cf74bd89812f0fe85b07c4a980d4ef2113279))
+
+
 ## [0.7.11](https://github.com/bborchers/ha-addons-chrony/compare/v0.7.10...v0.7.11) (2026-10-25)
 
 ### Dependency Updates
