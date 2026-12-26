@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.6](https://github.com/bborchers/ha-addons-grafana/compare/v0.6.5...v0.6.6) (2026-12-26)
+
+### Dependency Updates
+
+* **deps:** update dependency grafana/grafana to v13.4.1 ([#63](https://github.com/bborchers/ha-addons-grafana/issues/63)) ([d96e525](https://github.com/bborchers/ha-addons-grafana/commit/d96e525875f63067aada7eb1e2564b62ba28c0f1))
+
+
 ## [0.6.5](https://github.com/bborchers/ha-addons-grafana/compare/v0.6.4...v0.6.5) (2026-11-28)
 
 ### Dependency Updates
