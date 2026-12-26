@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.8](https://github.com/bborchers/ha-addons-victoriametrics/compare/v1.6.7...v1.6.8) (2026-12-26)
+
+### Dependency Updates
+
+* **deps:** update hassio-addons base image to v22 ([#30](https://github.com/bborchers/ha-addons-victoriametrics/issues/30)) ([395be12](https://github.com/bborchers/ha-addons-victoriametrics/commit/395be121d115aa13fe28edd8e09eaf8288d1f015))
+
+
 ## [1.6.6](https://github.com/bborchers/ha-addons-victoriametrics/compare/v1.6.5...v1.6.6) (2026-11-26)
 
 ### Dependency Updates
