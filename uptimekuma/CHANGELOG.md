@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.33](https://github.com/bborchers/ha-addons-uptimekuma/compare/v0.5.32...v0.5.33) (2026-12-30)
+
+### Dependency Updates
+
+* **deps:** update hassio-addons base image to v22.0.1 ([c1ac617](https://github.com/bborchers/ha-addons-uptimekuma/commit/c1ac6173b96cce31bc2e3fef135b854eb2a0f4fc))
+
+
 ## [0.5.32](https://github.com/bborchers/ha-addons-uptimekuma/compare/v0.5.31...v0.5.32) (2026-12-26)
 
 ### Dependency Updates
