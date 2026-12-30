@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.9](https://github.com/bborchers/ha-addons-grafana/compare/v0.6.8...v0.6.9) (2026-12-30)
+
+### Dependency Updates
+
+* **deps:** update hassio-addons base image to v22.0.1 ([1ad4ecf](https://github.com/bborchers/ha-addons-grafana/commit/1ad4ecfd3cccf9bff15a459dfb31f064b267d6af))
+
+
 ## [0.6.8](https://github.com/bborchers/ha-addons-grafana/compare/v0.6.7...v0.6.8) (2026-12-26)
 
 ### Dependency Updates
