@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.6.10](https://github.com/bborchers/ha-addons-victoriametrics/compare/v1.6.9...v1.6.10) (2026-12-30)
+
+### Dependency Updates
+
+* **deps:** update hassio-addons base image to v22.0.1 ([b9f75d6](https://github.com/bborchers/ha-addons-victoriametrics/commit/b9f75d6f09a5d48877fdf015441a6ee6696d356b))
+
+### CI Updates
+
+* **ci:** remove obsolete Release Drafter workflow ([9997977](https://github.com/bborchers/ha-addons-victoriametrics/commit/9997977906091adeb976e6789d97927b204e4e20))
+
+
 ## [1.6.9](https://github.com/bborchers/ha-addons-victoriametrics/compare/v1.6.8...v1.6.9) (2026-12-26)
 
 ### Bug Fixes
